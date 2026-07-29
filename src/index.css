@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --sky: #4F8EF7;
+  --ocean: #2563EB;
+  --coral: #FF7A59;
+  --sand: #FFF7ED;
+  --cloud: #F8FAFC;
+  --text: #111827;
+  --bg: #FFFFFF;
+
+  --color-sky: #4F8EF7;
+  --color-ocean: #2563EB;
+  --color-coral: #FF7A59;
+  --color-sand: #FFF7ED;
+  --color-cloud: #F8FAFC;
+  --color-text: #111827;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F8FAFC;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Shimmer / Skeleton animation */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, #F1F5F9 25%, #E2E8F0 50%, #F1F5F9 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
